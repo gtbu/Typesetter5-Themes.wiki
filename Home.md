@@ -1,11 +1,13 @@
 Welcome to the Typesetter5-Themes wiki!
 
-Welcome to the Typesetter5-Themes wiki!
+Additional themes 👍 
 
-* Bsnav -
+* Bsnav 
 
 * bstrap - a bootstrap 5 theme with 6 variants
 
 * sm-multi 
 
 * smartbt3- multi  -  a bootstrap 3 theme with variants
+
+* smartstrap45m2  -  a bootstrap 4 theme with variants
