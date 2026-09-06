@@ -6,7 +6,7 @@ Additional themes 👍
 
 * bstrap - a bootstrap 5 theme with 6 variants   --  [Demo](http://typesetter5.bplaced.net/light-side)
 
-* sm-multi 
+* sm-multi -- [Demo](http://typesetter5.bplaced.net/smart-multi-vio)
 
 * smartbt3- multi  -  a bootstrap 3 theme with variants
 
